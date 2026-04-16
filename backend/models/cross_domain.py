@@ -1,5 +1,5 @@
 import numpy as np
-from backend.models.similarity_utils import calculate_cosine_similarity
+from backend.utils.similarity import calculate_cosine_similarity
 
 class CrossDomainMapper:
     def __init__(self, content_model, movies_df, products_df):
@@ -27,7 +27,7 @@ class CrossDomainMapper:
         for idx in top_indices:
             product_row = self.products_df.iloc[idx]
             results.append({
-                "product_id": int(product_row['product_id']),
+                "product_id": product_row['product_id'],
                 "title": product_row['title'],
                 "description": product_row['description'],
                 "similarity_score": float(similarities[idx]),

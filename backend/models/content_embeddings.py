@@ -1,7 +1,7 @@
 import numpy as np
 import pandas as pd
 from sentence_transformers import SentenceTransformer
-from backend.models.similarity_utils import calculate_cosine_similarity
+from backend.utils.similarity import calculate_cosine_similarity
 
 class ContentModel:
     def __init__(self, model_name='all-MiniLM-L6-v2'):

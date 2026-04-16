@@ -1,6 +1,6 @@
 import pandas as pd
 import numpy as np
-from backend.models.similarity_utils import tag_match_score
+from backend.utils.similarity import tag_match_score
 
 class HybridRecommender:
     def __init__(self, cf_model, content_model, movies_df):

@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.python-version
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+python-debug.log
+.vscode/
+.ipynb_checkpoints/
