@@ -1,0 +1,41 @@
+product_id,title,description,tags
+P001,Introduction to Astrophysics,A comprehensive beginner course covering stellar evolution black holes and cosmology using real NASA data.,space physics science
+P002,Mars Exploration Science,Explore the geology atmosphere and potential for life on Mars through NASA mission data and case studies.,space science engineering
+P003,Cognitive Psychology and Decision Making,Understand how the human mind processes information makes decisions and is influenced by cognitive biases.,psychology mental-health
+P004,History of Computing and AI,Trace the origins of computing from the Turing machine to modern neural networks and artificial intelligence.,history AI computing
+P005,Machine Learning Fundamentals,A project-based course introducing supervised learning unsupervised learning and model evaluation in Python.,AI data-science
+P006,Statistics for Data Science,Master probability distributions hypothesis testing and regression analysis using real-world business datasets.,data-science analytics mathematics
+P007,Entrepreneurship and Lean Startup,Learn how to validate business ideas rapidly build MVPs and iterate using the Lean Startup methodology.,business entrepreneurship
+P008,Women in STEM: Breaking Barriers,A historical overview of women's contributions to science technology engineering and mathematics throughout history.,history women-in-stem biography
+P009,Linguistics and Language Models,An exploration of how language works and how large language models are trained to understand and generate text.,linguistics AI
+P010,Linear Algebra for Machine Learning,A visual and intuitive course on vectors matrices and transformations essential for understanding deep learning.,mathematics AI
+P011,Behavioral Economics,Study how psychological factors influence economic decisions challenging classical economic rationality theory.,economics psychology business
+P012,Epidemiology and Global Health,Understand how diseases spread through populations and how public health responses are designed and evaluated.,biology health science
+P013,Ethics in Artificial Intelligence,Examine the moral and societal implications of AI systems including bias fairness privacy and algorithmic accountability.,AI ethics philosophy
+P014,Philosophy of Space and Time,Deep dive into the philosophical questions raised by Einstein's relativity and modern cosmology.,space philosophy physics
+P015,The Life of Stephen Hawking: Science and Legacy,A biographical educational series exploring Hawking's theories on black holes and the nature of time.,physics biography history science
+P016,Orbital Mechanics and Space Mission Design,Learn how satellites and spacecraft are launched maneuvered and navigated using Newtonian physics and calculus.,space physics engineering
+P017,Engineering Problem Solving and Crisis Management,Practical frameworks for diagnosing failures and managing engineering crises drawing from real NASA and industrial accidents.,engineering crisis-management history
+P018,Forensic Accounting and Financial Crime,Detect financial fraud money laundering and corporate crime using forensic accounting techniques.,crime finance business
+P019,Investigative Journalism Masterclass,Learn the tools techniques and ethics of investigative reporting with case studies from landmark journalism exposés.,journalism crime ethics
+P020,Global Terrorism and Counter-Intelligence,An academic review of modern terrorism networks intelligence methods and counter-terrorism policy.,history crime military politics
+P021,Product Strategy and the Smartphone Revolution,Analyze how mobile technology disrupted global markets through case studies of BlackBerry Apple and Android.,business technology history
+P022,The Franchise Business Model,Study the mechanics of franchise systems through the lens of McDonald's Subway and other global franchise brands.,business entrepreneurship history
+P023,Silicon Valley History and Innovation,A historical account of how Stanford University and venture capital shaped the technology industry in Silicon Valley.,technology history entrepreneurship
+P024,Intellectual Property and Innovation Law,An accessible course on patents copyright and trademarks covering landmark cases in technology and business.,law business engineering history
+P025,Leadership and the Apple Design Philosophy,Explore Steve Jobs' management philosophy product design principles and leadership style as taught in top MBA programs.,business biography entrepreneurship
+P026,Quantum Physics and the Nature of Reality,An intermediate course covering wave-particle duality entanglement and the philosophical debates at the core of quantum mechanics.,physics philosophy science
+P027,The Manhattan Project: Science Meets Ethics,A history of the atomic bomb project examining the physics the politics and the lasting ethical debates it sparked.,history physics science ethics war
+P028,Mathematics for Gifted Learners,Advanced problem-solving and competition math covering number theory combinatorics and proof techniques for exceptional students.,mathematics education
+P029,SETI and the Search for Extraterrestrial Intelligence,Explore the science and methodology behind the Search for Extraterrestrial Intelligence including signal detection and astrobiology.,space science physics
+P030,Crime Scene Investigation: Forensic Science,An applied science course covering fingerprint analysis DNA profiling and ballistics used in criminal investigations.,crime science deduction
+P031,Cold Case Investigation Methods,Learn how detectives and analysts use historical evidence data analysis and behavioral profiling to solve old cases.,crime history mystery
+P032,Critical Thinking and Logical Deduction,Build sharp analytical skills through puzzles logic games and structured reasoning exercises inspired by detective methodology.,deduction mystery psychology
+P033,Criminal Psychology and Behavioral Analysis,Understand the psychological underpinnings of violent criminal behavior and how FBI profilers use behavioral analysis.,crime psychology thriller
+P034,History of Law and Justice Systems,A survey of how legal systems evolved from ancient codes to modern constitutional law across different civilizations.,history law crime ethics
+P035,Natural Language Processing with Python,Build NLP pipelines for topic modeling sentiment analysis and text classification using modern Python libraries.,AI data-science computing
+P036,Algorithmic Trading and Financial Data Science,Apply machine learning and statistical models to build automated trading strategies using financial market data.,data-science AI business finance
+P037,Civil Rights Movement in America,A deep historical analysis of the African-American civil rights movement from Reconstruction through the 1970s.,history politics ethics biography
+P038,Political Movements and Social Change,Examine how grassroots political movements throughout history achieved systemic social and legislative change.,history politics ethics
+P039,War Crimes and International Law,Study the development of international humanitarian law and landmark war crimes tribunals from Nuremberg to The Hague.,history law crime ethics war
+P040,Environmental Science and Climate Policy,An interdisciplinary course connecting the science of climate change to policy debates international agreements and advocacy strategies.,science ethics politics
