@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pandas
+scikit-learn
+scipy
+streamlit
+plotly
+requests
+numpy
+pydantic
+lightfm
+sentence-transformers
+python-multipart
